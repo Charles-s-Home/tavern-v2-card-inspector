@@ -1,0 +1,33 @@
+{
+  "name": "tavern-v2-card-inspector",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and ESM library to inspect, validate, export, and embed SillyTavern / Character Card V2 & V3 PNG metadata (chara/ccv3).",
+  "type": "module",
+  "main": "./src/png.mjs",
+  "exports": {
+    ".": "./src/png.mjs"
+  },
+  "bin": {
+    "tavern-card": "./bin/tavern-card.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "sillytavern",
+    "character-card",
+    "tavern-v2",
+    "chara-card-v2",
+    "chara-card-v3",
+    "png-metadata",
+    "ai-companion",
+    "ai-desktop-companion",
+    "nook"
+  ],
+  "homepage": "https://getnookai.com/tools/character-card-viewer/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Charles-s-Home/tavern-v2-card-inspector.git"
+  },
+  "license": "MIT"
+}
